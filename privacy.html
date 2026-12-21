@@ -12,7 +12,7 @@
   <nav><a href="./">Support</a><a href="privacy.html">Privacy Policy</a><a href="terms.html">Terms of Use</a></nav>
   <div class="card">
     <h1>Wakehug Privacy Policy</h1>
-    <p class="meta">Effective November 4, 2026 · Provided by ZenBa · <a href="mailto:zenbainc@gmail.com">zenbainc@gmail.com</a></p>
+    <p class="meta">Effective December 21, 2026 · Provided by ZenBa · <a href="mailto:zenbainc@gmail.com">zenbainc@gmail.com</a></p>
 
     <h2>The short version</h2>
     <ul>
@@ -40,8 +40,20 @@
 
     <h2>Service providers</h2>
     <ul>
-      <li><strong>Google Cloud</strong> (Vertex AI, Cloud Run, Firestore, Text-to-Speech) processes call audio and text to provide the service. Under Google Cloud's terms, customer data is not used to train Google's models.</li>
+      <li><strong>Google Cloud</strong> (Vertex AI, Cloud Run, Firestore, Text-to-Speech) processes call audio and text to provide the service, and hosts the server that checks Meta Quest sign-ins. Under Google Cloud's terms, customer data is not used to train Google's models.</li>
       <li><strong>Apple</strong> (alarms, App Attest, Apple Weather, Maps, iCloud, in-app purchases). Apple Weather and Maps receive an approximate location only.</li>
+      <li><strong>Meta</strong> (Meta Quest version only) confirms your account and purchase when a call starts.</li>
+    </ul>
+
+    <h2>Wakehug on Meta Quest</h2>
+    <p>The Meta Quest version works like the iPhone app, with these differences:</p>
+    <ul>
+      <li><strong>Your Meta user ID and a one-time proof from Meta.</strong> When you start a call, the app asks Meta's platform for your Meta user ID and a one-time proof (a nonce). Wakehug's server sends both to Meta to check that the request is genuine and that your account owns Wakehug, then opens a short session (about 30 minutes). The server does not keep your Meta user ID. It keeps only a one-way hash of it, so your minutes are counted and, if you link your iPhone plan, counted against that plan. We never show, share or sell your Meta user ID, and we never use it for advertising or tracking.</li>
+      <li><strong>Your voice during a live call</strong> streams through Wakehug's server to Google, as on iPhone. It is not kept.</li>
+      <li><strong>Notes, cards, followed topics and settings</strong> are stored only on your headset. Uninstalling Wakehug removes them.</li>
+      <li><strong>Linking your iPhone plan</strong> (Settings › iPhone plan) uses a 6-digit code shown on the headset. The server stores the link between the hashed Meta user ID and your iPhone's plan until you unlink it.</li>
+      <li><strong>"My room"</strong> shows your room through the headset's cameras (passthrough). Wakehug does not capture, store or send those images.</li>
+      <li>The Quest version does not use your calendar, reminders, contacts or location.</li>
     </ul>
 
     <h2>Your choices</h2>
@@ -57,7 +69,7 @@
     <p>Wakehug is intended for adults (18 and over), and we do not knowingly collect information from children.</p>
 
     <h2>Security</h2>
-    <p>Requests to Wakehug's server must come from a genuine copy of the app (Apple App Attest), travel over encrypted connections, and are rate-limited. The server keeps no audio or call content.</p>
+    <p>Requests to Wakehug's server must come from a genuine copy of the app (Apple App Attest on iPhone, Meta's user proof on Meta Quest), travel over encrypted connections, and are rate-limited. The server keeps no audio or call content.</p>
 
     <h2>Changes</h2>
     <p>If what we share changes, the app will ask you to agree again before your next call, and this page will show the new effective date.</p>
